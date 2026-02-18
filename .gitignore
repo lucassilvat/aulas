@@ -1,0 +1,18 @@
+# Python / virtual envs
+__pycache__/
+*.py[cod]
+.venv/
+.venv-manim/
+
+# Local caches
+.cache/
+
+# Manim raw render outputs (keep published docs instead)
+media/
+slides/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
