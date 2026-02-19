@@ -2,8 +2,9 @@
 
 This project is already prepared for GitHub Pages with:
 
-- `docs/index.html`
-- `docs/index_assets/*`
+- `docs/index.html` (página de seleção de aulas)
+- `docs/aulas/soma-de-vetores/*`
+- `docs/aulas/movimento-uniforme/*`
 - `docs/.nojekyll`
 
 ## 1) Publish for the first time
@@ -27,6 +28,12 @@ Run:
 
 ```bash
 ./scripts/build_github_pages.sh
+```
+
+Optional: if you also want to re-render both scenes before exporting:
+
+```bash
+RENDER=1 ./scripts/build_github_pages.sh
 ```
 
 Then commit and push:
